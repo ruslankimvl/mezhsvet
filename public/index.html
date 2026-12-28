@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Межсвет</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="description" content="Приключение для друзей: мечи, магия и мир, где закат встречается с лунной ночью."><meta name="theme-color" content="#2b2140"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas><canvas id="o"></canvas>
+<div id="hud" hidden>
+ <div id="me"><div class="lv" id="lv">1</div><div class="bars"><b id="nm"></b><div class="bar hp"><i id="hp"></i><span id="hpt"></span></div><div class="bar mp"><i id="mp"></i><span id="mpt"></span></div><div class="bar xp"><i id="xp"></i></div></div></div>
+ <button id="track" type="button"><b id="qn"></b><span id="qt"></span></button>
+ <div id="boss" hidden><b id="bn"></b><div class="bar hp"><i id="bh"></i></div></div>
+ <div id="zone" aria-live="polite"><b></b><span></span></div><div id="notes" aria-live="polite"></div>
+ <div id="mini"><canvas id="mm" width="300" height="300"></canvas><span id="on"></span></div>
+ <nav id="nav"></nav>
+ <div id="chat"><div id="log"></div><form id="cf" hidden><input id="ci" maxlength="160" autocomplete="off" placeholder="Сказать всем" aria-label="Сообщение в чат"></form></div>
+ <button id="use" type="button" hidden><kbd>E</kbd><span></span></button><button id="use2" type="button" aria-label="Позвать коня" title="Позвать коня (H)"></button><div id="combo" hidden><div></div><p></p></div>
+ <div id="skills"></div><div id="stick" hidden><i></i></div>
+</div>
+<div id="panel" hidden><div class="box"><header><h2 id="pt"></h2><button type="button" id="px" aria-label="Закрыть">✕</button></header><div id="pb"></div></div></div>
+<div id="dead" hidden><h2>Вы упали</h2><p id="by"></p><button type="button" id="rv" class="go">Вернуться в Порубежье</button></div>
+<div id="wait" hidden><p>Связь прервалась. Возвращаем вас в мир…</p></div>
+<div id="start"><div class="side"><h1>Межсвет</h1><p class="lead" id="lead">Город на границе вечного заката и лунной ночи. Возьмите меч или посох и зовите друзей.</p><div id="form"><p id="load">Строим мир…</p></div><p id="err" role="alert"></p></div></div>
+<script src="three.min.js"></script><script type="module" src="client.js"></script></body></html>
