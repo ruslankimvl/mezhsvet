@@ -1,0 +1,15 @@
+{
+  "name": "mezhsvet",
+  "version": "1.0.0",
+  "description": "Межсвет: браузерная ММО",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0",
+    "ws": "^8.23.4"
+  },
+  "type": "module",
+  "private": true
+}
