@@ -89,9 +89,9 @@ export const MOBS={
  idol:{n:'Солнечный истукан',l:11,hp:526,dmg:36,spd:3.2,rng:3.2,cd:2.2,xp:125,m:'golem',s:1.3,z:'ruins',cnt:9,ag:10},
  shade:{n:'Лунная тень',l:13,hp:473,dmg:43,spd:5.2,rng:2.7,cd:1.5,xp:150,m:'shade',s:1.15,z:'edge',cnt:11,ag:14},
  brute:{n:'Осколочный голем',l:15,hp:864,dmg:56,spd:3.4,rng:3.6,cd:2.3,xp:215,m:'shardling',s:1.55,z:'edge',cnt:6,ag:11},
- oak:{n:'Древень, хранитель рощи',l:9,hp:9000,dmg:38,spd:3.4,rng:5,cd:2.1,xp:620,m:'leshy',s:3,z:'oak',cnt:1,ag:18,boss:1,add:'leshy'},
- prince:{n:'Костяной Князь',l:13,hp:30000,dmg:58,spd:4,rng:5,cd:1.9,xp:1350,m:'prince',s:2.5,z:'crypt',cnt:1,ag:18,boss:1,add:'bones'},
- maw:{n:'Пожиратель Света',l:17,hp:65000,dmg:84,spd:4.2,rng:6,cd:1.8,xp:2900,m:'eater',s:3.1,z:'maw',cnt:1,ag:20,boss:1,add:'shade'}};
+ oak:{n:'Древень, хранитель рощи',l:9,hp:5000,dmg:38,spd:3.4,rng:5,cd:2.1,xp:620,m:'leshy',s:3,z:'oak',cnt:1,ag:18,boss:1,add:'leshy'},
+ prince:{n:'Костяной Князь',l:13,hp:15000,dmg:58,spd:4,rng:5,cd:1.9,xp:1350,m:'prince',s:2.5,z:'crypt',cnt:1,ag:18,boss:1,add:'bones'},
+ maw:{n:'Пожиратель Света',l:17,hp:32000,dmg:84,spd:4.2,rng:6,cd:1.8,xp:2900,m:'eater',s:3.1,z:'maw',cnt:1,ag:20,boss:1,add:'shade'}};
 export const FIRES=PROPS.filter(p=>p.k==='fire'),CANES=PROPS.filter(p=>p.k==='cane'),RIDE=1.6;
 export const NPC=[{k:'elder',n:'Староста Мирон',x:-3.5,z:-6,r:.4,role:'Задания'},{k:'smith',n:'Кузнец Агата',x:12.5,z:10,r:-2,role:'Заточка и скупка'},{k:'herb',n:'Травница Юна',x:-12,z:-10.5,r:1,role:'Зелья'}];
 export const QUESTS=[
